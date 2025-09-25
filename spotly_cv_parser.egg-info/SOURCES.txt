@@ -1,0 +1,8 @@
+pyproject.toml
+app/__init__.py
+app/main.py
+spotly_cv_parser.egg-info/PKG-INFO
+spotly_cv_parser.egg-info/SOURCES.txt
+spotly_cv_parser.egg-info/dependency_links.txt
+spotly_cv_parser.egg-info/requires.txt
+spotly_cv_parser.egg-info/top_level.txt
